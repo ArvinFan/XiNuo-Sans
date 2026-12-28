@@ -1,0 +1,15 @@
+# Raw personal notebook photos (do not publish)
+input/
+
+# Intermediate extraction artifacts
+work/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
